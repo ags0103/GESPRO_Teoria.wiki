@@ -24,8 +24,6 @@ C) Del resto del equipo, de la experiencia del desarrollo y de las investigacion
 
 D) Del resto del equipo, de la experiencia del desarrollo y de las críticas que realiza el cliente al producto mejorando el producto final satisfaciendo sus necesidades. (El cliente no tiene que realizar ninguna crítica si no que tiene que esperar un producto innovador).
 
-
- 
 3º Cuáles son los objetivos de la gestión ágil:
 
 A) Valor, Reducción de desarrollo, Agilidad, Velocidad y Resultados fiables. (No se tiene que reducir el desarrollo si no lo que tarda en salir al mercado)
