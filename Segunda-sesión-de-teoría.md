@@ -9,8 +9,11 @@ https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema2.jpeg
 1º ¿Cuál de las siguientes es una de las características que ha propiciado el desarrollo de software ágil?
 
 A)Lanzamiento constante de novedades, innovación.
+
 B)Reducción del tiempo de desarrollo.
+
 C)Cambios y mejoras rápidas.
+
 D)Todas las anteriores. *
 *D, todas las características descritas en las opciones A, B y C son los principales motivos del cambio a la metodología     ágil.
 
