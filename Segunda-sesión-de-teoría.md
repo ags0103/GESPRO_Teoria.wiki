@@ -1,10 +1,10 @@
-## Esquemas segunda sesión de teoría:
+# Esquemas segunda sesión de teoría:
 
 https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema1.jpeg
 
 https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema2.jpeg 
 
-## Preguntas de las páginas 33 a 48 del libro "Scrum Manager Gestión de Proyectos":
+# Preguntas de las páginas 33 a 48 del libro "Scrum Manager Gestión de Proyectos":
 
 ### 1º ¿Cuál de las siguientes es una de las características que ha propiciado el desarrollo de software ágil?
 
