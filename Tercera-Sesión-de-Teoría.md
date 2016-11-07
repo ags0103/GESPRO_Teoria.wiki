@@ -6,7 +6,7 @@ https://github.com/ags0103/GESPRO_Teoria/blob/master/esquemaConceptualTema4.jpg
 
 ## pregunta 1
 ¿A cuál de los elementos que define Scrum se corresponde la siguiente definición: 
-“Lsta de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo”?
+“Lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo”?
 
 A)	Pila del producto: (product backlog).*
 
@@ -17,6 +17,7 @@ C)	Incremento.
 D)	Ninguna de las anteriores.
 
 B) No puede ser la Pila del Sprint ya que su definición es la sigueinte: La pila de Sprint es: “lista de los trabajos que debe realizar el equipo durante el Srint para generar el incremento previsto.”
+
 C) No puede ser el incremento; ya que su definición es la siguiente: El Incremento es: “Resultado de cada Sprint.”
 
 
@@ -52,6 +53,9 @@ D) Equipo de desarrollo o "primarios" y propietarios o "secundarios".
 
 
 La respuesta correcta es la A, ya que a partir de la metáfora de la gallina y el cerdo se puede ver la diferencia entre los grupos de personas comprometidos e implicados en el proyecto. 
+
 B no es correcta ya que no existe ninguna denominación primarios o secundarios para explicar qué tipo de grupos participan en el modelo Scrum. 
+
 C no es correcta ya que los cerdos (comprometidos) son tanto propietarios como el equipo de desarrollo, mientras que las gallinas (implicados) son aquellos interesados en el proyecto quienes participan pero no de un modo tan directo, como puede ser la dirección comercial, marketing o la dirección general. 
+
 D no es correcta, ya que tanto el equipo de desarrollo como los propietarios forma parte del grupo comprometido, y además de eso, no existe ninguna definición de grupo de personas primarios y secundarios. 
