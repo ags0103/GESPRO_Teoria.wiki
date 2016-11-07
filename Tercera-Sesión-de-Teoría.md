@@ -20,8 +20,10 @@ B) No puede ser la Pila del Sprint ya que su definición es la sigueinte: La pil
 C) No puede ser el incremento; ya que su definición es la siguiente: El Incremento es: “Resultado de cada Sprint.”
 
 
+
 ## pregunta 2
 Cuál de las siguientes necesidades no corresponden con el control de la evolución del proyecto:
+
 A)	Revisión interacciones.
 
 B)	Desarrollo evolutivo.
@@ -32,15 +34,22 @@ D)	Organización jerárquica.
 
 E)	Colaboración .
 
+
 La respuesta correcta seria corrección de fallos y organización jerárquica, ya que Scrum controla los proyectos de forma empírica y adaptable  a través de las practicas: revisión de las interacciones, desarrollo incremental, desarrollo evolutivo, auto organización, colaboración y visión general del proyecto. Así, se ve que forma parte el resto de las opciones a las características del control de la evolución del proyecto. 
+
 
 
 ## pregunta 3
 ¿Cómo se denomina a los grupos  de personas que intervienen en el proyecto? 
+
 A) Comprometidos o "cerdos" e implicados o "gallinas".*
+
 B) Primarios o "cerdos"  y secundarios o "gallinas".
+
 C) propietarios o "cerdos" y clientes o "gallinas".
+
 D) Equipo de desarrollo o "primarios" y propietarios o "secundarios".
+
 
 La respuesta correcta es la A, ya que a partir de la metáfora de la gallina y el cerdo se puede ver la diferencia entre los grupos de personas comprometidos e implicados en el proyecto. 
 B no es correcta ya que no existe ninguna denominación primarios o secundarios para explicar qué tipo de grupos participan en el modelo Scrum. 
