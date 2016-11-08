@@ -20,7 +20,7 @@ D)Todas las anteriores
 
 *D, todas las características descritas en las opciones A, B y C son los principales motivos del cambio a la metodología     ágil.
 
-### 2º Los equipos multidisciplinarios y todos los miembros aportan y aprenden de:
+### 2º Los equipos multidisciplinarios aprenden de:
 
 A) Del cliente y su propia experiencia y de las investigaciones para mejorar el valor y el componente innovador que espera el cliente. (Se aprende del grupo de su propia experiencia de desarrollo.)
 
@@ -30,7 +30,7 @@ C) Del resto del equipo, de la experiencia del desarrollo y de las investigacion
 
 D) Del resto del equipo, de la experiencia del desarrollo y de las críticas que realiza el cliente al producto mejorando el producto final satisfaciendo sus necesidades. (El cliente no tiene que realizar ninguna crítica si no que tiene que esperar un producto innovador).
 
-*C
+*C los equipos multidisciplinarios aprenden del resto del equipo,  de las investigaciones para mejorar el valor y el componente innovador que espera el cliente y de la experiencia del desarrollo.
 
 ### 3º Cuáles son los objetivos de la gestión ágil:
 
