@@ -8,9 +8,9 @@
 
 # Preguntas de las páginas 33 a 48 del libro "Scrum Manager Gestión de Proyectos":
 
-### 1º ¿Cuál de las siguientes características ha propiciado el desarrollo de software ágil?
+### 1º ¿Cuál de las siguientes características del nuevo escenario ha propiciado el desarrollo de software ágil?
 
-A)Lanzamiento constante de novedades, innovación.
+A)Lanzamiento constante de novedades e innovación.
 
 B)Reducción del tiempo de desarrollo.
 
@@ -26,9 +26,11 @@ A) Del cliente y su propia experiencia y de las investigaciones para mejorar el 
 
 B) Del cliente y sus opciones de mejora y de las investigaciones para mejorar el valor y el componente innovador que espera el cliente. (El cliente no tiene que aportar mejoras ya que uno de los componentes claves es la innovación realizada al producto)
 
-C) Del resto del equipo, de la experiencia del desarrollo y de las investigaciones para mejorar el valor y del componente innovador que espera el cliente.*
+C) Del resto del equipo, de la experiencia del desarrollo y de las investigaciones para mejorar el valor y del componente innovador que espera el cliente
 
 D) Del resto del equipo, de la experiencia del desarrollo y de las críticas que realiza el cliente al producto mejorando el producto final satisfaciendo sus necesidades. (El cliente no tiene que realizar ninguna crítica si no que tiene que esperar un producto innovador).
+
+*C
 
 ### 3º Cuáles son los objetivos de la gestión ágil:
 
