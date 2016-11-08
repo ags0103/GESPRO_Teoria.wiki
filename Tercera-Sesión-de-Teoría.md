@@ -1,5 +1,6 @@
 # **Esquema conceptual**
-https://github.com/ags0103/GESPRO_Teoria/blob/master/esquemaConceptualTema4.jpg
+<a href="http://subefotos.com/ver/?af77d58abce66813c63d4713c323799fo.jpg" target="_blank"><img src="http://thumbs.subefotos.com/af77d58abce66813c63d4713c323799fo.jpg" /></a>
+
 
 
 # **Preguntas **
