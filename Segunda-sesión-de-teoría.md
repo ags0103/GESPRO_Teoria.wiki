@@ -40,4 +40,6 @@ B) Valor, Reducción de tiempo de entrega, Agilidad, Velocidad y Resultados fiab
 
 C) Valor, Reducción del tiempo de salida al mercado, Velocidad y Flexibilidad. (Faltan objetivos)
 
-D) Valor, Reducción del tiempo de salida al mercado, Agilidad, Flexibilidad y Resultados fiables.*
+D) Valor, Reducción del tiempo de salida al mercado, Agilidad, Flexibilidad y Resultados fiables
+
+*D son valor, reducción del tiempo de salida al mercado, agilidad, flexibilidad y resultados fiables.
