@@ -14,7 +14,7 @@ B)Reducción del tiempo de desarrollo.
 
 C)Cambios y mejoras rápidas.
 
-D)Todas  las anteriores.
+D)Todas las anteriores
 
 *D, todas las características descritas en las opciones A, B y C son los principales motivos del cambio a la metodología     ágil.
 
