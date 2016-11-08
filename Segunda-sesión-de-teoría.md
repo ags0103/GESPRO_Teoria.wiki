@@ -6,7 +6,7 @@ https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema2.jpeg
 
 # Preguntas de las páginas 33 a 48 del libro "Scrum Manager Gestión de Proyectos":
 
-### 1º ¿Cuál de las siguientes es una de las características que ha propiciado el desarrollo de software ágil?
+### 1º ¿Cuál de las siguientes características ha propiciado el desarrollo de software ágil?
 
 A)Lanzamiento constante de novedades, innovación.
 
