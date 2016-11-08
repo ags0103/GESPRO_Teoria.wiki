@@ -1,8 +1,10 @@
 # Esquemas segunda sesión de teoría:
 
-https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema1.jpeg
+<a href="http://subefotos.com/ver/?4c529d3ee42aa3e5bb51fa5fddf2609ao.jpg" target="_blank"><img src="http://thumbs.subefotos.com/4c529d3ee42aa3e5bb51fa5fddf2609ao.jpg" /></a>
 
-https://www.dropbox.com/home/GESPRO/TEOR%C3%8DA?preview=Esquema+Tema2.jpeg 
+
+<a href="http://subefotos.com/ver/?33f55610c6b784a13e785be1c26e3c50o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/33f55610c6b784a13e785be1c26e3c50o.jpg" /></a>
+
 
 # Preguntas de las páginas 33 a 48 del libro "Scrum Manager Gestión de Proyectos":
 
