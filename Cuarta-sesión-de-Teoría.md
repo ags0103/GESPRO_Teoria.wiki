@@ -48,7 +48,8 @@ F) Todos conocen el modelo de trabajo con Scrum.
 ## 4º ¿Sobre qué roles es habitual una asignación de las responsabilidades de proyecto?
 
 A)
- -Garantía de funcionamiento de Scrum => Calidad o procesos 
+
+-Garantía de funcionamiento de Scrum => Calidad o procesos 
  
 -Garantía de gestión de producto => Product manager 
  
