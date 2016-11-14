@@ -10,8 +10,9 @@ A) De Management
 B) De Procesos.
 C) De Producción.
 D) B y C son correctas.
-*B) Las tareas del área de Procesos son: Configuración de Scrum, Mejora continua y Garantía de funcionamiento de Scrum en cada proyecto.
-*C) Las tareas del área de Producción son: Producto, Auto-organización y Tecnología ágil
+
+B) Las tareas del área de Procesos son: Configuración de Scrum, Mejora continua y Garantía de funcionamiento de Scrum en cada proyecto.
+C) Las tareas del área de Producción son: Producto, Auto-organización y Tecnología ágil
 
 ## 2º En un equipo: (marcar todas las correctas)
 
