@@ -97,19 +97,20 @@ condiciones de ser entregada al cliente final.
 
 
 PREGUNTA 5:
+
 Señala el concepto correcto sobre el Incremento:
 
 
--Parte de producto que sirve para contrastar la plataforma y el diseño.
+A)Parte de producto que sirve para contrastar la plataforma y el diseño.
 
 
--Parte de producto realizada en un sprint y potencialmente entregable. (Correcta)
+B)Parte de producto realizada en un sprint y potencialmente entregable. (Correcta)
 
 
--Sistema que requiere documentación y procesos de validación y verificación.
+C)Sistema que requiere documentación y procesos de validación y verificación.
 
 
--Funcionalidad de la pila del producto que se refiere a funcionalidades entregables.
+D)Funcionalidad de la pila del producto que se refiere a funcionalidades entregables.
 
 
 La correcta es la b ya que es la única opción con la definición correcta de incremento ya que el resto son generalidades teoricas que se hablan sobre el incremento.
