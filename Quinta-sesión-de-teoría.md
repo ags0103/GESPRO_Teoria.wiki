@@ -1,1 +1,23 @@
-es la quinta sesión de teoría con las preguntas y la imagen del esquema
+# ESQUEMA
+
+
+
+
+# PREGUNTAS
+
+PREGUNTA 1: 
+
+
+
+PREGUNTA 2: 
+
+
+
+PREGUNTA 3:
+
+
+
+PREGUNTA 4:
+
+
+
