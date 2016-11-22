@@ -9,6 +9,9 @@
 
 # preguntas
 
+## 1.	Rellena esta ilustración relaccionada con las reuniones en Scrumm:
+
+
 
 <a href="http://subefotos.com/ver/?d9ffa14b60e6319f530af3e965eb2b76o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/d9ffa14b60e6319f530af3e965eb2b76o.jpg" /></a>
 
@@ -25,7 +28,7 @@
 
 
 
-¿Que se realiza en el seguimiento del sprint ?
+## ¿Que se realiza en el seguimiento del sprint ?
 
 
 A)Reunión diaria breve, de no más de 15 minutos, en la que cada miembro del equipo dice las tareas en las que está trabajando, si se ha encontrado o prevé encontrarse con algún impedimento, y actualiza sobre la pila del sprint las ya terminadas, o los tiempos de trabajo que les quedan.
@@ -42,7 +45,9 @@ C)Reunión diaria breve donde se actualiza sobre la pila del sprint las ya termi
 
 
 
-¿Cuál de las siguientes cuestiones debe plantear cada miembro del equipo en la reunión?
+## ¿Cuál de las siguientes cuestiones debe plantear cada miembro del equipo en la reunión?
+
+
 A)	Tarea en la que trabajo ayer.
 
 
@@ -60,7 +65,7 @@ D)*Las opciones A, B y C son todas las cuestiones que debe plantear cada uno de 
 
 
 
-Durante la revisión del sprint, que tipo de reunión se realiza?
+## Durante la revisión del sprint, que tipo de reunión se realiza?
 
 
 -A) Reunión orientada a tomar decisiones.
