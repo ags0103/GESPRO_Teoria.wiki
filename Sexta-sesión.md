@@ -10,7 +10,7 @@
 # preguntas
 
 
-a href="http://subefotos.com/ver/?d9ffa14b60e6319f530af3e965eb2b76o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/d9ffa14b60e6319f530af3e965eb2b76o.jpg" /></a>
+<a href="http://subefotos.com/ver/?d9ffa14b60e6319f530af3e965eb2b76o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/d9ffa14b60e6319f530af3e965eb2b76o.jpg" /></a>
 
 
 
