@@ -80,4 +80,5 @@ D)*Las opciones A, B y C son todas las cuestiones que debe plantear cada uno de 
 -D) Reunión de larga duración juntando a todo el equipo.
 
 
-La opción correcta es la C)* La reunión no ha de durar mas de una hora donde se muestra el resultado final y con un ámbito informal e informativo.                        
+La opción correcta es la C)* 
+La reunión no ha de durar mas de una hora donde se muestra el resultado final y con un ámbito informal e informativo.                        
