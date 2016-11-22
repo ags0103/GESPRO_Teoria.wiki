@@ -81,4 +81,5 @@ D)*Las opciones A, B y C son todas las cuestiones que debe plantear cada uno de 
 
 
 La opción correcta es la C)* 
+                                                                                                                                                  
 La reunión no ha de durar mas de una hora donde se muestra el resultado final y con un ámbito informal e informativo.                        
