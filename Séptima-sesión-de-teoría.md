@@ -29,11 +29,12 @@ C)
 - El objetivo de “Scrum Management” es trabajar con la mejor relación tiempo / simplicidad.
 
 **respuesta correcta A
- Medir es eficaz
 
- Medir añade dificultad
+- Medir es eficaz
 
- El objetivo de “Scrum Management” es trabajar con la mejor relación valor / simplicidad.
+- Medir añade dificultad
+
+- El objetivo de “Scrum Management” es trabajar con la mejor relación valor / simplicidad.
 
 ## 2º Para la medición del avance del proyecto…
 
