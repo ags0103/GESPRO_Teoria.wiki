@@ -4,7 +4,6 @@
 
 # **Preguntas de las páginas 87 a 105 del libro "Scrum Manager Gestión de Proyectos":**
 
-
 ## 1º¿Cuales son los criterios para el diseño y aplicación de métricas?
 
 A) 
@@ -36,7 +35,6 @@ C)
 
  El objetivo de “Scrum Management” es trabajar con la mejor relación valor / simplicidad.
 
-
 ## 2º Para la medición del avance del proyecto…
 
 A)Primero realizaremos una estimación del tiempo de trabajo total. Además diariamente actualizaremos los tiempos de trabajo invertidos.
@@ -53,7 +51,6 @@ La diferencia mostrará el porcentaje ejecutado de las tareas, y por tanto, el d
 
 *la respuesta correcta es la B.
 
-
 ## 3º La gestión ágil determina el grado de avance del proyecto por:
 
 A)-El trabajo ya realizado.
@@ -66,8 +63,7 @@ D)-Ninguna de las anteriores.
 
 *La respuesta correcta es la c ya que es el que mide la duración prevista de cada trabajo.
 
-
-4º ¿A cuál de los tiempos se refiere la siguiente definición: “tiempo total de trabajo, equivale a la jornada laboral”?
+## 4º ¿A cuál de los tiempos se refiere la siguiente definición: “tiempo total de trabajo, equivale a la jornada laboral”?
 
 A) Tiempo Real
 
@@ -83,8 +79,7 @@ B) La definición de Tiempo Ideal es: “Tiempo de trabajo en “condiciones ide
 
 C) La definición de Velocidad es: “Magnitud que viene determinada por la cantidad de trabajo realizada en un periodo de tiempo (Timebox) Los equipos que miden el trabajo con tiempo ideal, hablan de Velocidad.”
 
-
-5º Cuales de las siguientes afirmaciones sobre la estimación poquer  es falsa:
+## 5º Cuales de las siguientes afirmaciones sobre la estimación poquer  es falsa:
 
 A) No definir tareas demasiado grandes, porque entorpece la precisión de las estimaciones y la identificación de riesgos.
 
