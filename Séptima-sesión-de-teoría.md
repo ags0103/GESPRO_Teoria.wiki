@@ -1,5 +1,16 @@
 # **Esquemas séptima sesión de teoría:**
 
+Medición: Consideraciones (No deja subirlo horizontal aunque edite la foto)
+
+<a href="http://subefotos.com/ver/?ab5c6ef8c08c2a3d82652b527270d5a9o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/ab5c6ef8c08c2a3d82652b527270d5a9o.jpg" /></a>
+
+Medición: Las Unidades
+
+<a href="http://subefotos.com/ver/?eb6c16e93297a9f19b7be756e7d36ca2o.jpg" target="_blank"><img src="http://thumbs.subefotos.com/eb6c16e93297a9f19b7be756e7d36ca2o.jpg" /></a>
+
+Medición: Las Herramientoas
+
+<a href="http://subefotos.com/ver/?06f75f5d859ae5a3acfd2cc8f69bac55o.png" target="_blank"><img src="http://thumbs.subefotos.com/06f75f5d859ae5a3acfd2cc8f69bac55o.jpg" /></a>
 
 
 # **Preguntas de las páginas 87 a 105 del libro "Scrum Manager Gestión de Proyectos":**
