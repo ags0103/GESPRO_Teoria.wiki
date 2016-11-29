@@ -1,5 +1,6 @@
 # Esquemas séptima sesión de teoría:
 
+<a href="http://subefotos.com/ver/?130213df5d96e054daa108faf517ca8do.jpg" target="_blank"><img src="http://thumbs.subefotos.com/130213df5d96e054daa108faf517ca8do.jpg" /></a>
 
 # Preguntas de las páginas 107 a 117 del libro "Scrum Manager Gestión de Proyectos":
 
