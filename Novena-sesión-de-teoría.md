@@ -45,12 +45,12 @@ C) FALSA. Kanban   La gestión de un proyecto puede utilizar señalización Kanb
 
 ## 4º Indique que aporta Kanban además de información y de pautas de flujo y control:
 
-a) Monitorización y regulación de flujo y la carga de trabajo.
+A) Monitorización y regulación de flujo y la carga de trabajo.
 
-b) Generar un flujo de trabajo que lleva los problemas a la superficie.
+B) Generar un flujo de trabajo que lleva los problemas a la superficie.
 
-c) Produce un flujo arrítmico de trabajo y que favorece la procastinación
+C) Produce un flujo arrítmico de trabajo y que favorece la procastinación
 
-d) Produce desarrollo incremental.
+D) Produce desarrollo incremental.
 
 *La cuestión C es la falsa ya que produce un ritmo sostenido y evita la ley de Parkinson.
